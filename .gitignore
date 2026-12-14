@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+backend/agentconnect.db
+frontend/node_modules/
+frontend/dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Database temporary files
+*.db-wal
+*.db-shm
+*.sqlite*
+*.log
+
+# Python testing and cache
+.pytest_cache/
+.coverage
